@@ -903,7 +903,7 @@ ul { list-style: none; }
   margin-top: 3rem;
 }
 
-/* Reusable "external link" card — same white-card + arrow affordance as
+/* Reusable "external link" card - same white-card + arrow affordance as
    .paper-link, so any component pointing offsite reads consistently. */
 .link-card {
   background: var(--white);
